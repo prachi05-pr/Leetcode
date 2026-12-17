@@ -17,6 +17,7 @@ class Solution {
             n++;
         }
          temp=head;
+         
          if(n==1){
             return null;
         }

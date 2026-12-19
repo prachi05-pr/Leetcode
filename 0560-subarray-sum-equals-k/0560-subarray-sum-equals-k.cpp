@@ -21,9 +21,6 @@ public:
         if(h.find(rem)!=h.end()){
          count+=h[rem];
         }
-        // if(h.find(rem)==h.end()){
-        //     h[ps[j]]=0;
-        // }
         h[ps[j]] ++;
         }
         return count;

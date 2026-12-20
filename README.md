@@ -51,6 +51,7 @@ My_problem solving skills
 | [0141-linked-list-cycle](https://github.com/prachi05-pr/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prachi05-pr/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prachi05-pr/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0242-valid-anagram](https://github.com/prachi05-pr/Leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/prachi05-pr/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/prachi05-pr/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/prachi05-pr/Leetcode/tree/master/0771-jewels-and-stones) |
@@ -62,6 +63,7 @@ My_problem solving skills
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/prachi05-pr/Leetcode/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/prachi05-pr/Leetcode/tree/master/0455-assign-cookies) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/prachi05-pr/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prachi05-pr/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -89,6 +91,7 @@ My_problem solving skills
 | [0076-minimum-window-substring](https://github.com/prachi05-pr/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/prachi05-pr/Leetcode/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/prachi05-pr/Leetcode/tree/master/0139-word-break) |
+| [0242-valid-anagram](https://github.com/prachi05-pr/Leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/prachi05-pr/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0771-jewels-and-stones](https://github.com/prachi05-pr/Leetcode/tree/master/0771-jewels-and-stones) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/prachi05-pr/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |

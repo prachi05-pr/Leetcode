@@ -53,6 +53,7 @@ My_problem solving skills
 | [0141-linked-list-cycle](https://github.com/prachi05-pr/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prachi05-pr/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prachi05-pr/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/prachi05-pr/Leetcode/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/prachi05-pr/Leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/prachi05-pr/Leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/prachi05-pr/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -173,6 +174,7 @@ My_problem solving skills
 | [0007-reverse-integer](https://github.com/prachi05-pr/Leetcode/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/prachi05-pr/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/prachi05-pr/Leetcode/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/prachi05-pr/Leetcode/tree/master/0202-happy-number) |
 | [0836-rectangle-overlap](https://github.com/prachi05-pr/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/prachi05-pr/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/prachi05-pr/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -207,6 +209,7 @@ My_problem solving skills
 | [0141-linked-list-cycle](https://github.com/prachi05-pr/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prachi05-pr/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/prachi05-pr/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/prachi05-pr/Leetcode/tree/master/0202-happy-number) |
 | [0455-assign-cookies](https://github.com/prachi05-pr/Leetcode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/prachi05-pr/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/prachi05-pr/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -341,4 +344,5 @@ My_problem solving skills
 | ------- |
 | [0141-linked-list-cycle](https://github.com/prachi05-pr/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prachi05-pr/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/prachi05-pr/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->

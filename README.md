@@ -13,6 +13,7 @@ My_problem solving skills
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0037-sudoku-solver](https://github.com/prachi05-pr/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/prachi05-pr/Leetcode/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/prachi05-pr/Leetcode/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/prachi05-pr/Leetcode/tree/master/0079-word-search) |
 | [0118-pascals-triangle](https://github.com/prachi05-pr/Leetcode/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/prachi05-pr/Leetcode/tree/master/0120-triangle) |
@@ -111,6 +112,7 @@ My_problem solving skills
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/prachi05-pr/Leetcode/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/prachi05-pr/Leetcode/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/prachi05-pr/Leetcode/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/prachi05-pr/Leetcode/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/prachi05-pr/Leetcode/tree/master/0931-minimum-falling-path-sum) |
@@ -257,6 +259,7 @@ My_problem solving skills
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/prachi05-pr/Leetcode/tree/master/0054-spiral-matrix) |
 | [2390-removing-stars-from-a-string](https://github.com/prachi05-pr/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/prachi05-pr/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/prachi05-pr/Leetcode/tree/master/3498-reverse-degree-of-a-string) |

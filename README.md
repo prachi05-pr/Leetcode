@@ -7,6 +7,7 @@ My_problem solving skills
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/prachi05-pr/Leetcode/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/prachi05-pr/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/prachi05-pr/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/prachi05-pr/Leetcode/tree/master/0031-next-permutation) |
@@ -310,6 +311,7 @@ My_problem solving skills
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/prachi05-pr/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/prachi05-pr/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -363,4 +365,8 @@ My_problem solving skills
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/prachi05-pr/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->

@@ -19,6 +19,7 @@ My_problem solving skills
 | [0120-triangle](https://github.com/prachi05-pr/Leetcode/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/prachi05-pr/Leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/prachi05-pr/Leetcode/tree/master/0198-house-robber) |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/prachi05-pr/Leetcode/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/prachi05-pr/Leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/prachi05-pr/Leetcode/tree/master/0416-partition-equal-subset-sum) |
@@ -175,6 +176,7 @@ My_problem solving skills
 | [0062-unique-paths](https://github.com/prachi05-pr/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/prachi05-pr/Leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/prachi05-pr/Leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
 | [0836-rectangle-overlap](https://github.com/prachi05-pr/Leetcode/tree/master/0836-rectangle-overlap) |
 | [1352-product-of-the-last-k-numbers](https://github.com/prachi05-pr/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/prachi05-pr/Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -230,11 +232,13 @@ My_problem solving skills
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/prachi05-pr/Leetcode/tree/master/2427-number-of-common-factors) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/prachi05-pr/Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/prachi05-pr/Leetcode/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
 |  |
@@ -345,4 +349,16 @@ My_problem solving skills
 | [0141-linked-list-cycle](https://github.com/prachi05-pr/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/prachi05-pr/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/prachi05-pr/Leetcode/tree/master/0202-happy-number) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/prachi05-pr/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->

@@ -13,6 +13,7 @@ My_problem solving skills
 | [0031-next-permutation](https://github.com/prachi05-pr/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/prachi05-pr/Leetcode/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/prachi05-pr/Leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/prachi05-pr/Leetcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/prachi05-pr/Leetcode/tree/master/0054-spiral-matrix) |
@@ -315,6 +316,7 @@ My_problem solving skills
 | [0004-median-of-two-sorted-arrays](https://github.com/prachi05-pr/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0035-search-insert-position](https://github.com/prachi05-pr/Leetcode/tree/master/0035-search-insert-position) |
 | [0540-single-element-in-a-sorted-array](https://github.com/prachi05-pr/Leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/prachi05-pr/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/prachi05-pr/Leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |

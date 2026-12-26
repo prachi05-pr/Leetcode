@@ -6,7 +6,12 @@ public:
         int ans=INT_MAX;
         int end=nums.size() -1;
         while(st<=end){
+              if (nums[st] <= nums[end]) {
+                ans = min(ans, nums[st]);
+                break;
+            }
              int mid=st + (end-st)/2;
+               
           // Left half is sorted
             if (nums[st] <= nums[mid]) {
 
